@@ -1,0 +1,13 @@
+
+
+1. Recursion :- 
+Recursion means a function calls itself again and again until a condition tells it to stop.
+
+example
+def count(n):
+    if n == 0:          # Base case
+        return
+    print(n)
+    count(n - 1)        # Recursive call
+
+count(5)
